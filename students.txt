@@ -1,0 +1,6 @@
+1,Ece,ece@outlook.com,3.44,Good
+2,Ceren,ceren@outlook.com,3.22,Good
+3,Emre,emre@outlook.com,1.2,Probation
+4,Ali,ali@outlook.com,2.32,Average
+5,Nehir,nehir@outlook.com,2.5,Average
+6,Kerem,kerem@outlook.com,3.12,Good
