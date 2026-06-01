@@ -1,4 +1,4 @@
-# University Course Registration System
+# University Course Registration System 
 
 A Java-based university course registration system developed using object-oriented programming principles.
 
@@ -21,3 +21,4 @@ A Java-based university course registration system developed using object-orient
 ## Author
 
 Ceren Eroğlu
+Yaren Ece Cinci
