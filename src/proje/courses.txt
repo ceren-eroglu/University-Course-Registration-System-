@@ -1,0 +1,4 @@
+101,Programming 1,2,-1,Mon 10
+102,Programming 2,2,101,Tue 10
+103,Data Structures,2,-1,Mon 10
+104,Algorithms,1,-1,Wed 14

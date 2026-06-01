@@ -1,0 +1,3 @@
+1,Ali Veli,ali@gmail.com,3.2,Good
+2,Ayse Yilmaz,ayse@gmail.com,1.8,Probation
+3,Mehmet Kaya,mehmet@gmail.com,2.5,Good
