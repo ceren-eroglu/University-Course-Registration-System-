@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/Admin.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/Course.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/Department.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/Enrollable.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/Enrollment.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/FileManager.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/Graded.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/MainFrame.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/UniversitySystem.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/Professor.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/Transcript.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/Student.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/User.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/Waitlist.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/main.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/CourseFullException.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/PrerequisiteNotMetException.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/src/proje/ScheduleConflictException.java</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/students.txt</file>
+            <file>file:/Users/yarenece/NetBeansProjects/proje/courses.txt</file>
+        </group>
+    </open-files>
+</project-private>
